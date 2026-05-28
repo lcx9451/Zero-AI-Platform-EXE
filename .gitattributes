@@ -1,1 +1,2 @@
+*.rar filter=lfs diff=lfs merge=lfs -text
 /main.rar filter=lfs diff=lfs merge=lfs -text
